@@ -1,0 +1,74 @@
+[
+  {
+    "slug": "aikawakenichi",
+    "url": "https://aikawakenichi.com/",
+    "meta": {
+      "title": "Kenichi Aikawa - Photographer",
+      "description": "Portfolio of Kenichi Aikawa, a Photographer based in Tokyo. Active in Fashion, Portrait, Life style, Food, Corporate Advertising."
+    }
+  },
+  {
+    "slug": "houseofhoney",
+    "url": "https://www.houseofhoney.com/",
+    "meta": {
+      "title": "House of Honey | Interior Design Studio",
+      "description": "House of Honey designs soulful, expressive interiors where life is celebrated. A California-based studio creating spaces with warmth, craft and character."
+    }
+  },
+  {
+    "slug": "dblongbow",
+    "url": "https://db-longbow.webflow.io/",
+    "meta": {
+      "title": "Longbow | British Hand-Built Featherweight Sports Cars",
+      "description": "Longbow Motors: The first featherweight electric sports cars, designed, engineered & hand-built in England, redefining the sports car experience."
+    }
+  },
+  {
+    "slug": "vectrfl",
+    "url": "https://www.vectrfl.com/",
+    "meta": {
+      "title": "Vectr",
+      "description": "AI driven precision staffing for critical outages"
+    }
+  },
+  {
+    "slug": "units-gr",
+    "url": "https://units.gr/en/homepage/",
+    "meta": {
+      "title": "HomePage - Units",
+      "description": ""
+    }
+  },
+  {
+    "slug": "wembi",
+    "url": "https://www.wembi.ai/",
+    "meta": {
+      "title": "Wembi • Instant Digital Twin",
+      "description": "Wembi trasforma macchinari e asset IoT in Digital Twin intelligenti, con monitoraggio in tempo reale, controllo remoto e gestione avanzata degli impianti."
+    }
+  },
+  {
+    "slug": "pacomepertant",
+    "url": "https://pacomepertant.com/about",
+    "meta": {
+      "title": "Pacôme Pertant ✲ Portfolio",
+      "description": "I’m Pacome Pertant, motion and sound designer based in Paris. I move shapes and sound  to create emotional content. Always playing with rhythm, sound and visual narrative on a 2D and/or 3D canvas. Clean at times, experimental at others."
+    }
+  },
+  {
+    "slug": "noomoagency",
+    "url": "https://storytelling.noomoagency.com/",
+    "meta": {
+      "title": "Noomo | The power of digital Storytelling",
+      "description": "An immersive 3D websitesite exploring the principles of digital storytelling — through real Noomo projects for Salesforce, AMD, Coinbase , Intel and Vogue."
+    }
+  },
+  {
+    "slug": "aircenter",
+    "url": "https://aircenter.space/",
+    "meta": {
+      "title": "AIR business center",
+      "description": "Class (A) premium business center"
+    }
+  }
+]
