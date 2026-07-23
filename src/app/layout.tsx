@@ -1,11 +1,11 @@
 import type { Metadata } from 'next';
-import { Outfit } from 'next/font/google';
+import { Geist } from 'next/font/google';
 import './globals.css';
 
-const outfit = Outfit({
+const geist = Geist({
   subsets: ['latin'],
   weight: ['300', '400', '500', '600', '700', '800'],
-  variable: '--font-outfit',
+  variable: '--font-geist',
 });
 
 export const metadata: Metadata = {
@@ -52,14 +52,14 @@ export default function RootLayout({
   };
 
   return (
-    <html lang="en" className={`${outfit.variable} scroll-smooth`}>
+    <html lang="en" className={`${geist.variable} scroll-smooth`}>
       <head>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaMarkup) }}
         />
       </head>
-      <body className="font-sans antialiased bg-black text-white selection:bg-cyan-500/30 selection:text-cyan-200">
+      <body className="font-sans antialiased selection:bg-[#e35d88]/30 selection:text-white">
         {children}
       </body>
     </html>

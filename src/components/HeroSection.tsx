@@ -25,18 +25,18 @@ export default function HeroSection({ active }: HeroSectionProps) {
       className="relative min-h-screen w-full flex items-center justify-center flex-col px-6 overflow-hidden pt-24 pb-16 z-10"
     >
       {/* Background glowing radial spots — lighter blur for GPU performance */}
-      <div className="absolute top-1/4 left-1/4 w-[500px] h-[500px] bg-cyan-500/10 rounded-full blur-[80px] pointer-events-none -z-10 animate-pulse-slow" style={{ willChange: 'transform' }} />
-      <div className="absolute bottom-1/4 right-1/4 w-[500px] h-[500px] bg-purple-500/10 rounded-full blur-[80px] pointer-events-none -z-10 animate-pulse-slow" style={{ animationDelay: "2s", willChange: 'transform' }} />
+      <div className="absolute inset-x-6 top-24 h-px bg-gradient-to-r from-transparent via-[#e35d88]/55 to-transparent pointer-events-none -z-10" />
+      <div className="absolute right-[12%] top-[18%] h-40 w-40 rounded-full border border-[#f4a6bb]/25 pointer-events-none -z-10" />
 
       <div className="max-w-5xl mx-auto text-center flex flex-col items-center justify-center mt-8">
         {/* Animated badge */}
         <div
-          className={`inline-flex items-center space-x-2 px-3 py-1.5 rounded-full glass-panel border border-white/10 text-cyan-300 text-xs font-semibold tracking-wider uppercase mb-8 transition-all duration-1000 ${active ? "translate-y-0 opacity-100" : "translate-y-6 opacity-0"
+          className={`inline-flex items-center space-x-2 px-3 py-1.5 rounded-full border border-[#e35d88]/35 bg-[#e35d88]/10 text-[#f4a6bb] text-xs font-semibold tracking-wider uppercase mb-8 transition-all duration-1000 ${active ? "translate-y-0 opacity-100" : "translate-y-6 opacity-0"
             }`}
           style={{ transitionDelay: "150ms" }}
         >
-          <span className="w-1.5 h-1.5 bg-cyan-400 rounded-full animate-ping"></span>
-          <span>Next-Gen Enterprise Automation</span>
+          <span className="w-1.5 h-1.5 bg-[#e35d88] rounded-full"></span>
+          <span>Systems for real business momentum</span>
         </div>
 
         {/* Headline */}
@@ -49,14 +49,14 @@ export default function HeroSection({ active }: HeroSectionProps) {
             Intelligence, in motion.
           </span>
           <span
-            className={`block bg-clip-text text-transparent bg-gradient-to-r from-white via-cyan-100 to-cyan-300 transition-all duration-1000 ${active ? "translate-y-0 opacity-100" : "translate-y-8 opacity-0"
+            className={`block text-white transition-all duration-1000 ${active ? "translate-y-0 opacity-100" : "translate-y-8 opacity-0"
               }`}
             style={{ transitionDelay: "450ms" }}
           >
             IINTELIPROX
           </span>
           <span
-            className={`block bg-clip-text text-transparent bg-gradient-to-r from-cyan-400 via-blue-200 to-purple-400 text-3xl sm:text-5xl md:text-7xl font-extrabold mt-3 tracking-wide transition-all duration-1000 ${active ? "translate-y-0 opacity-100" : "translate-y-8 opacity-0"
+            className={`block text-[#e35d88] text-3xl sm:text-5xl md:text-7xl font-extrabold mt-3 tracking-wide transition-all duration-1000 ${active ? "translate-y-0 opacity-100" : "translate-y-8 opacity-0"
               }`}
             style={{ transitionDelay: "600ms" }}
           >
@@ -82,7 +82,7 @@ export default function HeroSection({ active }: HeroSectionProps) {
           <a
             href="#services"
             onClick={(e) => handleScrollTo(e, "services")}
-            className="w-full sm:w-auto px-8 py-4 bg-white text-black font-semibold rounded-full hover:bg-cyan-400 hover:text-black transition-all duration-300 border border-white flex items-center justify-center gap-2 group hover:shadow-[0_0_30px_rgba(6,182,212,0.35)]"
+            className="w-full sm:w-auto px-8 py-4 bg-[#e35d88] text-white font-semibold rounded-full hover:bg-[#f4a6bb] hover:text-[#09090b] transition-all duration-300 border border-[#e35d88] flex items-center justify-center gap-2 group"
           >
             Explore Services
             <svg
@@ -97,7 +97,7 @@ export default function HeroSection({ active }: HeroSectionProps) {
           <a
             href="#contact"
             onClick={(e) => handleScrollTo(e, "contact")}
-            className="w-full sm:w-auto px-8 py-4 glass-panel text-white hover:text-cyan-300 hover:border-cyan-400/50 font-semibold rounded-full transition-all duration-300 flex items-center justify-center gap-2 border border-white/10"
+            className="w-full sm:w-auto px-8 py-4 bg-transparent text-white hover:text-[#f4a6bb] hover:border-[#e35d88]/60 font-semibold rounded-full transition-all duration-300 flex items-center justify-center gap-2 border border-white/20"
           >
             Schedule Consultation
             <svg
@@ -123,7 +123,7 @@ export default function HeroSection({ active }: HeroSectionProps) {
             { value: "10x+", label: "Growth Velocity Factor" },
           ].map((stat, i) => (
             <div key={i} className="flex flex-col items-center justify-center">
-              <span className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight bg-clip-text text-transparent bg-gradient-to-b from-white to-cyan-300 text-glow-cyan">
+              <span className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
                 {stat.value}
               </span>
               <span className="text-xs sm:text-sm text-white/50 font-medium tracking-wide mt-2 text-center uppercase">

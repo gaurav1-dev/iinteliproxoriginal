@@ -16,10 +16,10 @@ export default function Navbar({ visible }: NavbarProps) {
     const handleScroll = () => {
       const isScrolled = window.scrollY > 20;
       if (isScrolled) {
-        el.classList.add("bg-black/75", "backdrop-blur-md", "py-4", "border-white/5");
+        el.classList.add("bg-black/95", "py-4", "border-white/10");
         el.classList.remove("bg-transparent", "py-6", "border-transparent");
       } else {
-        el.classList.remove("bg-black/75", "backdrop-blur-md", "py-4", "border-white/5");
+        el.classList.remove("bg-black/95", "py-4", "border-white/10");
         el.classList.add("bg-transparent", "py-6", "border-transparent");
       }
     };
@@ -57,7 +57,7 @@ export default function Navbar({ visible }: NavbarProps) {
             onClick={(e) => handleLinkClick(e, "hero")}
             className="flex items-center space-x-3 group"
           >
-            {/* Hexagon/Diamond wireframe icon representing AI Connection */}
+            {/* Existing mark is retained; only its surrounding treatment changes. */}
             <div className="relative w-8 h-8 flex items-center justify-center">
               <div className="absolute inset-0 border border-cyan-400 rotate-45 rounded-sm transition-transform duration-500 group-hover:rotate-90"></div>
               <div className="absolute inset-0 border border-purple-500 -rotate-45 rounded-sm transition-transform duration-500 group-hover:rotate-45"></div>
@@ -82,7 +82,7 @@ export default function Navbar({ visible }: NavbarProps) {
                 key={link.id}
                 href={`#${link.id}`}
                 onClick={(e) => handleLinkClick(e, link.id)}
-                className="text-sm font-medium text-white/70 hover:text-cyan-400 transition-colors duration-200"
+                className="text-sm font-medium text-white/70 hover:text-pink-400 transition-colors duration-200"
               >
                 {link.label}
               </a>
@@ -94,10 +94,8 @@ export default function Navbar({ visible }: NavbarProps) {
             <a
               href="#contact"
               onClick={(e) => handleLinkClick(e, "contact")}
-              className="relative inline-flex items-center justify-center px-5 py-2 text-sm font-medium tracking-wide text-white transition-all duration-300 rounded-full group overflow-hidden border border-white/10"
+              className="relative inline-flex items-center justify-center px-5 py-2 text-sm font-medium tracking-wide text-white transition-all duration-300 rounded-full group bg-pink-500 border border-pink-400/80 hover:bg-pink-400"
             >
-              <div className="absolute inset-0 bg-gradient-to-r from-cyan-500/20 to-purple-600/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-              <div className="absolute inset-0 bg-gradient-to-r from-cyan-400 to-purple-500 opacity-0 group-hover:scale-105 transition-transform duration-500 -z-10 blur-md"></div>
               <span className="relative z-10 flex items-center gap-2">
                 Book a Demo
                 <svg

@@ -1,13 +1,5 @@
 "use client";
-import React, {
-  useState,
-  useEffect,
-  useRef,
-  useCallback,
-  lazy,
-  Suspense,
-} from "react";
-import NeuralScene, { IntroState } from "@/components/NeuralScene";
+import { lazy, Suspense, useCallback, useEffect, useRef } from "react";
 import Navbar from "@/components/Navbar";
 import HeroSection from "@/components/HeroSection";
 
@@ -33,7 +25,8 @@ function SectionFallback() {
 }
 
 export default function Home() {
-  const [introState, setIntroState] = useState<IntroState>("scene1");
+  // Lead with the work instead of a long, abstract particle intro.
+  const introState: string = "completed";
 
   // ─── Scroll progress as a REF, not state ─────────────────────────────────
   // Using useState here caused a React re-render on every single scroll pixel,
@@ -58,11 +51,8 @@ export default function Home() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, [introState]);
 
-  const handleSkipIntro = useCallback(() => {
-    setIntroState("completed");
-  }, []);
-
   const isIntroActive = introState !== "completed";
+  const handleSkipIntro = () => undefined;
 
   return (
     <div
@@ -70,13 +60,6 @@ export default function Home() {
         isIntroActive ? "h-screen overflow-hidden" : "h-auto overflow-y-auto"
       }`}
     >
-      {/* 3D Plexus Canvas Backdrop */}
-      <NeuralScene
-        introState={introState}
-        onStateChange={setIntroState}
-        getScrollProgress={getScrollProgress}
-      />
-
       {/* Cinematic Intro Overlay */}
       {isIntroActive && (
         <div className="absolute inset-0 flex flex-col items-center justify-between py-10 px-6 z-30 select-none pointer-events-none">
@@ -105,7 +88,7 @@ export default function Home() {
           <div className="w-full flex justify-between items-center max-w-7xl px-4 pointer-events-auto">
             {/* Progress dots */}
             <div className="flex items-center space-x-3">
-              {(["scene1", "scene2", "scene3", "scene4", "scene5"] as IntroState[]).map(
+              {(["scene1", "scene2", "scene3", "scene4", "scene5"] as string[]).map(
                 (scene, i) => (
                   <div
                     key={scene}
